@@ -1,0 +1,13 @@
+2025-10-27 14:20:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:21:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:22:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:23:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:24:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:25:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:26:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:27:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:28:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:29:39 - EventID: 4625 - Failed login for user: admin from IP: 192.168.1.100
+2025-10-27 14:31:39 - EventID: 4624 - Successful login for user: admin from IP: 192.168.1.100
+2025-10-27 14:35:39 - EventID: 4672 - Special privileges assigned to admin
+2025-10-27 14:40:39 - EventID: 4688 - New process: C:\Windows\System32\cmd.exe
